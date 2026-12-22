@@ -406,6 +406,69 @@ body {
   min-height: 1.2em;
 }
 
+.contacto-enlaces {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.enlace-contacto {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.85rem 1rem;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  color: #111827;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.enlace-contacto:hover {
+  transform: translateY(-2px);
+  border-color: #111827;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.icono-contacto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background-color: #f3f4f6;
+  color: #111827;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.enlace-contacto:hover .icono-contacto {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+.texto-contacto {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.texto-contacto strong {
+  font-size: 0.95rem;
+  line-height: 1.2;
+}
+
+.texto-contacto small {
+  font-size: 0.82rem;
+  color: #6b7280;
+  overflow-wrap: anywhere;
+}
+
 /* FOOTER */
 .pie-pagina {
   padding: 2rem 0;
